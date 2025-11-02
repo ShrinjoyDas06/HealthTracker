@@ -1,0 +1,35 @@
+# Node modules
+node_modules/
+ 
+# Expo
+.expo/
+.expo-shared/
+
+
+# Android
+android/app/build/
+android/.gradle/
+android/app/**/*.keystore
+
+# iOS
+ios/Pods/
+ios/build/
+ios/*.xcodeproj/project.xcworkspace/
+ios/*.xcworkspace/
+ios/DerivedData/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+expo-debug.log*
+
+# Misc
+*.DS_Store
+*.env
+*.local
+.vscode/
+.idea/
+
+# Expo Web
+.web-build/
